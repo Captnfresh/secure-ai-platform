@@ -1,0 +1,16 @@
+LAST SEEN   TYPE      REASON              OBJECT                        MESSAGE
+34m         Normal    SuccessfulCreate    replicaset/ollama-f8fc94bd5   Created pod: ollama-f8fc94bd5-2p4g4
+34m         Normal    ScalingReplicaSet   deployment/ollama             Scaled up replica set ollama-f8fc94bd5 from 0 to 1
+34m         Normal    Scheduled           pod/ollama-f8fc94bd5-2p4g4    Successfully assigned ai/ollama-f8fc94bd5-2p4g4 to lab-1.europe-west2-a.c.<project-id>.internal
+34m         Normal    Pulling             pod/ollama-f8fc94bd5-2p4g4    Pulling image "ollama/ollama:latest"
+32m         Normal    Pulled              pod/ollama-f8fc94bd5-2p4g4    Successfully pulled image "ollama/ollama:latest" in 1m58.377s (1m58.377s including waiting). Image size: 3473186827 bytes.
+32m         Normal    Created             pod/ollama-f8fc94bd5-2p4g4    Container created
+32m         Normal    Started             pod/ollama-f8fc94bd5-2p4g4    Container started
+11m         Normal    Scheduled           pod/ollama-f8fc94bd5-kzvg8    Successfully assigned ai/ollama-f8fc94bd5-kzvg8 to lab-1.europe-west2-a.c.<project-id>.internal
+11m         Normal    SuccessfulCreate    replicaset/ollama-f8fc94bd5   Created pod: ollama-f8fc94bd5-kzvg8
+11m         Normal    Killing             pod/ollama-f8fc94bd5-2p4g4    Stopping container ollama
+11m         Normal    Pulled              pod/ollama-f8fc94bd5-kzvg8    Successfully pulled image "ollama/ollama:latest" in 559ms (559ms including waiting). Image size: 3473186827 bytes.
+11m         Normal    Created             pod/ollama-f8fc94bd5-kzvg8    Container created
+11m         Normal    Started             pod/ollama-f8fc94bd5-kzvg8    Container started
+11m         Normal    Pulling             pod/ollama-f8fc94bd5-kzvg8    Pulling image "ollama/ollama:latest"
+11m         Warning   Unhealthy           pod/ollama-f8fc94bd5-kzvg8    Readiness probe failed: Error: model 'qwen2.5:0.5b' not found

@@ -1,0 +1,2 @@
+NAME                     READY   STATUS    RESTARTS   AGE   IP              NODE                                                     NOMINATED NODE   READINESS GATES
+ollama-f8fc94bd5-kzvg8   1/1     Running   0          11m   192.168.0.148   lab-1.europe-west2-a.c.<project-id>.internal   <none>           <none>

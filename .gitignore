@@ -1,0 +1,33 @@
+# Kubernetes credentials - the cluster's master key
+kubeconfig
+*.kubeconfig
+admin.conf
+.kube/
+
+# Keys, certificates and secrets
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+google_compute_engine*
+*.json.key
+service-account*.json
+credentials*.json
+.env
+.env.*
+*.tfvars
+
+# Terraform state can contain secrets
+*.tfstate
+*.tfstate.*
+.terraform/
+
+# OS and editor clutter
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
