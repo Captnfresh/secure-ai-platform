@@ -45,6 +45,6 @@ Each week:
 ## Follow along
 
 - LinkedIn: _add your profile link_
-- Medium: _add your Medium link_
+- Medium: [Lab 01 write-up](https://medium.com/@adebowale.devsecops/i-built-a-kubernetes-cluster-ran-an-ai-model-on-it-then-broke-it-on-purpose-b0e0dc37156a)
 
 Feedback and corrections are welcome. Open an issue.
