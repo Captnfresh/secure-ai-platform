@@ -1,6 +1,6 @@
 # secure-ai-platform
 
-**Learning to secure the platforms AI runs on, one lab a week, in plain English.**
+**Securing the platforms AI runs on, one lab a week, explained in plain English.**
 
 I'm Adebowale Adesanya, a DevSecOps lead. Through 2027 I'm building a small AI inference platform on Kubernetes, then securing it layer by layer, and writing up every step so that people new to the field can follow along.
 
@@ -9,7 +9,7 @@ Each week:
 - ✍️ **a write-up** on Medium
 - 📊 **a LinkedIn carousel** summarising it
 
-**The rule: I only teach what I've actually built.** If something confused me, the lab explains it so it doesn't confuse you.
+**The rule: I only teach what I've actually built.** Each lab covers the common sticking points, so beginners don't get stuck.
 
 ---
 

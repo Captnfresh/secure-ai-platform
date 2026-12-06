@@ -2,7 +2,7 @@
 
 **What you'll build:** a real Kubernetes cluster on a locked-down cloud VM, running a small AI model, and then you'll watch Kubernetes repair it by itself when you break it.
 
-**Who this is for:** anyone new to Kubernetes or cloud security. Every term is explained the first time it appears. If something confused me while building this, I explain it here so it doesn't confuse you.
+**Who this is for:** anyone new to Kubernetes or cloud security. Every term is explained the first time it appears. The parts that commonly trip people up are explained in detail.
 
 **Time:** about 3 hours, including reading.
 **Cost:** roughly $0.15 an hour while the VM runs, and close to nothing when it's stopped (only the disk is charged). These are estimates, so check current GCP prices.
@@ -19,7 +19,7 @@
 6. [Part D: break it and watch it heal](#6-part-d-break-it-and-watch-it-heal)
 7. [Problems I hit and how I fixed them](#7-problems-i-hit-and-how-i-fixed-them)
 8. [Shortcuts I took (and will fix later)](#8-shortcuts-i-took-and-will-fix-later)
-9. [What I learned](#9-what-i-learned)
+9. [Key takeaways](#9-key-takeaways)
 10. [Clean up and costs](#10-clean-up-and-costs)
 
 ---
@@ -671,7 +671,7 @@ Being honest about shortcuts is part of doing security work.
 
 ---
 
-## 9. What I learned
+## 9. Key takeaways
 
 - **Kubernetes is a promise-keeper.** You describe what should exist, and it keeps checking and fixing.
 - **Build the security first, then the thing.** Nothing should exist unprotected, even for a minute.
